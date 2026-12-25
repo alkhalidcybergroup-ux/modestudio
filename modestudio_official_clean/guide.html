@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="google-site-verification" content="HRjJzTJ0dgaP19FUOUtNeN1xVvRYZ5ewBXTQSLmyodc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Mockup, Format & Printing Guide — MODESTUDIO</title>
+  <meta name="description" content="Complete guide to GLB, GLTF, OBJ+MTL, STL, 3MF exports, 4K PNG vs JPG vs WebP, and Commercial Pack mockups in MODESTUDIO." />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <link rel="canonical" href="https://polished-disk-22a7.smartdailytoolshub.workers.dev/guide.html" />
+  <meta property="og:title" content="3D Mockup, Format & Printing Guide — MODESTUDIO" />
+  <meta property="og:description" content="Complete guide to GLB, GLTF, OBJ+MTL, STL, 3MF exports, 4K PNG vs JPG vs WebP, and Commercial Pack mockups in MODESTUDIO." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" href="https://polished-disk-22a7.smartdailytoolshub.workers.dev/guide.html" />
+  <meta property="og:image" content="https://polished-disk-22a7.smartdailytoolshub.workers.dev/og-preview.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://polished-disk-22a7.smartdailytoolshub.workers.dev/og-preview.png" />
+  <meta name="theme-color" content="#111317" />
+  <link rel="icon" href="./favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0f121a;
+      --panel: #151a27;
+      --card: #1c2233;
+      --border: #262f45;
+      --gold: #d4af37;
+      --accent: #5872e0;
+      --text: #eef2ff;
+      --muted: #9aa6c4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 50% 0%, #1d2438 0%, #0f121a 55%, #0b0d13 100%);
+      color: var(--text);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.75;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: rgba(21, 26, 39, 0.94);
+      border-bottom: 1px solid var(--border);
+      padding: 14px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      backdrop-filter: blur(10px);
+    }
+    .nav-wrap {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      font-size: 16px;
+    }
+    .brand-icon {
+      width: 30px; height: 30px; border-radius: 7px;
+      background: linear-gradient(135deg, #e2c155 0%, #b88d24 100%);
+      display: inline-flex; align-items: center; justify-content: center;
+      color: #16130a; font-weight: 900; font-size: 15px;
+    }
+    .brand span { color: var(--gold); }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      margin-left: 16px;
+      transition: color 0.15s;
+    }
+    nav a:hover, nav a.active { color: #fff; }
+    .btn-studio {
+      background: linear-gradient(135deg, #d8b441 0%, #c2992c 100%);
+      color: #14120a !important;
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-weight: 700 !important;
+      font-size: 13px;
+    }
+    main {
+      max-width: 920px;
+      width: 100%;
+      margin: 34px auto 48px;
+      padding: 0 20px;
+      flex: 1;
+    }
+    article {
+      background: rgba(21, 26, 39, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #fff;
+    }
+    .meta {
+      color: var(--gold);
+      font-size: 13px;
+      font-weight: 600;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin: 28px 0 10px;
+      font-size: 19px;
+      font-weight: 700;
+      color: #fff;
+      border-bottom: 1px solid rgba(212, 175, 55, 0.22);
+      padding-bottom: 6px;
+    }
+    h3 { margin: 20px 0 8px; font-size: 16px; color: #dbe4ff; }
+    p, li { color: #cfd8f3; font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: #8ba5ff; }
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin: 18px 0;
+    }
+    .mini-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .mini-card strong { color: var(--gold); display: block; margin-bottom: 4px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      font-size: 14px;
+    }
+    th, td {
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      text-align: left;
+    }
+    th { background: #1e263b; color: var(--gold); font-weight: 700; }
+    td { background: rgba(28, 34, 51, 0.6); color: #d8e1fa; }
+    .callout {
+      background: rgba(212, 175, 55, 0.08);
+      border-left: 3px solid var(--gold);
+      padding: 14px 16px;
+      border-radius: 0 10px 10px 0;
+      margin: 18px 0;
+      color: #f3e5b3;
+    }
+    footer {
+      background: #121622;
+      border-top: 1px solid var(--border);
+      padding: 18px 20px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    footer a { color: var(--muted); text-decoration: none; margin: 0 10px; }
+    footer a:hover { color: #fff; }
+    @media (max-width: 640px) {
+      article { padding: 20px; }
+      nav a { margin-left: 10px; }
+      table { font-size: 12.5px; display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="./index.html" class="brand"><span class="brand-icon">◆</span><span translate="no" style="color:#fff">MODE<span>STUDIO</span></span></a>
+      <nav>
+        <a href="./guide.html" class="active">Guide</a>
+        <a href="./about.html" class="">About</a>
+        <a href="./privacy.html" class="">Privacy</a>
+        <a href="./terms.html" class="">Terms</a>
+        <a href="./contact.html" class="">Contact</a>
+        <a href="./index.html" class="btn-studio">Open Studio</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      
+<h1>Complete 3D Mockup, File Format &amp; Printing Guide</h1>
+<div class="meta">How to Design, Export &amp; Prepare Commercial Product Mockups in Your Browser</div>
+<p>Choosing the right image format, 3D file type, and camera setup can save hours when launching a product on Shopify, Etsy, Amazon, or preparing a digital bundle for sale. This guide walks through every export option inside <strong>MODESTUDIO</strong> so you can pick the exact format for your workflow.</p>
+
+<h2>1. Choosing the Right 3D &amp; Print Format</h2>
+<p>Different platforms and workflows expect different 3D specifications. MODESTUDIO exports five industry-standard formats plus a ready-to-sell Commercial Pack ZIP:</p>
+
+<table>
+  <thead>
+    <tr>
+      <th>Format</th>
+      <th>Best For</th>
+      <th>Color &amp; Textures</th>
+      <th>Units &amp; Orientation</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>GLB (Binary glTF)</strong></td>
+      <td>Web viewers, AR, Shopify 3D, Blender, Three.js</td>
+      <td>Embedded PBR materials &amp; textures</td>
+      <td>Meters, Y-up</td>
+    </tr>
+    <tr>
+      <td><strong>GLTF (JSON)</strong></td>
+      <td>Developers inspecting scene hierarchy &amp; web engines</td>
+      <td>Embedded / referenced PBR materials</td>
+      <td>Meters, Y-up</td>
+    </tr>
+    <tr>
+      <td><strong>OBJ + MTL + PNG</strong></td>
+      <td>Cinema 4D, Maya, 3ds Max, Photoshop, general editing</td>
+      <td>Material file + bundled <code>texture_label.png</code></td>
+      <td>Standard Y-up</td>
+    </tr>
+    <tr>
+      <td><strong>Binary STL</strong></td>
+      <td>3D printing slicers (Cura, PrusaSlicer, Bambu Studio)</td>
+      <td>Geometry only (single color)</td>
+      <td>Millimeters (mm), Z-up, resting on Z=0</td>
+    </tr>
+    <tr>
+      <td><strong>3MF (Color)</strong></td>
+      <td>Modern multi-color 3D printers &amp; Bambu/Prusa workflows</td>
+      <td>Per-part base material colors</td>
+      <td>Millimeters (mm), Z-up, resting on Z=0</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>2. Image Export Comparison: PNG vs. JPG vs. WebP</h2>
+<ul>
+  <li><strong>4K PNG (3840×2160)</strong>: Lossless quality with crisp typography and sharp logo edges. Best for print brochures, hero banners, and archiving.</li>
+  <li><strong>Transparent PNG</strong>: Removes the studio backdrop completely while preserving product alpha edges. Ideal for composite layouts in Canva, Photoshop, Figma, or marketplace listings.</li>
+  <li><strong>JPG</strong>: Smaller file size with solid background. Great for fast email attachments and platforms with strict upload limits.</li>
+  <li><strong>WebP</strong>: Modern web format combining high visual clarity with tiny file size — ideal for speeding up Shopify, WooCommerce, and landing pages.</li>
+</ul>
+
+<h2>3. Inside the Commercial Pack ZIP</h2>
+<p>When selling a product visualization or delivering client assets, exporting every angle and format one by one takes time. MODESTUDIO's one-click <strong>Commercial Pack ZIP</strong> automatically frames the camera cleanly and bundles:</p>
+<ul>
+  <li><strong>High-resolution renders</strong>: Hero 4K PNG, Transparent PNG, Front, Side, Top angles, JPG, and WebP previews.</li>
+  <li><strong>All 3D &amp; Print files</strong>: <code>model.glb</code>, <code>model.stl</code>, <code>model.3mf</code>, <code>model.obj</code>, <code>model.mtl</code>, and <code>texture_label.png</code>.</li>
+  <li><strong>Documentation</strong>: <code>README_AND_SPECS.txt</code> listing exact triangle counts, millimeter dimensions matching the exported STL/3MF geometry, and file descriptions.</li>
+</ul>
+
+<h2>4. Tips for Sharp Logos &amp; Clean Mockups</h2>
+<ul>
+  <li><strong>Use transparent PNG or SVG logos</strong>: Removing white background boxes from your artwork lets your logo sit naturally on matte black, kraft paper, brushed steel, or frosted glass materials.</li>
+  <li><strong>Mind vertical position &amp; scale</strong>: On cylindrical templates (mugs, bottles, cans, serum droppers), keep logo width balanced so text stays legible around the front curvature.</li>
+  <li><strong>Match lighting to material finish</strong>: Metallic gold accents and glossy packaging pop under high-contrast studio lighting, while kraft coffee pouches and ceramic mugs look most realistic with soft, matte finishes.</li>
+  <li><strong>Check multi-item Kits</strong>: Use the <em>Kits</em> category to showcase matching product lines in one frame — including <em>Perfume Kit</em>, <em>Coffee Kit</em>, <em>Skincare Trio</em>, <em>Cafe Combo</em>, <em>Gift Bundle</em>, <em>Starter Pack</em>, <em>Merch Bundle</em>, and <em>Roaster Set</em>.</li>
+</ul>
+
+<h2>5. Frequently Asked Questions</h2>
+<h3>Is MODESTUDIO really free with no watermarks?</h3>
+<p>Yes. All 100 templates, 4K image exports, transparent PNGs, 360° turntable videos, and 3D/print exports are free to download with zero watermarks.</p>
+
+<h3>Are my uploaded logos saved on your servers?</h3>
+<p>No. Processing runs 100% locally in your browser via WebGL. Your logo never leaves your device.</p>
+
+<h3>Can I sell products or digital packs created with MODESTUDIO?</h3>
+<p>Yes. You may use renders and exported files made with your own artwork for commercial stores, client presentations, portfolios, and digital product bundles.</p>
+
+<h3>Why does my STL file open flat on the build plate?</h3>
+<p>3D slicers expect millimeter units with the Z-axis pointing up. MODESTUDIO automatically rotates exported STL and 3MF meshes to Z-up, scales them to millimeters, and grounds the lowest point at <code>Z = 0</code> so they drop straight onto your print bed.</p>
+
+<h3>Which browsers work best?</h3>
+<p>Any modern desktop or mobile browser with WebGL support (Chrome, Edge, Safari, Firefox) works smoothly. For 4K exports and 360° video recording, a desktop browser with hardware acceleration enabled gives the fastest results.</p>
+
+<div class="callout">
+  Ready to create your first mockup? <a href="./index.html" style="color:#d4af37;font-weight:700">Open MODESTUDIO 3D Studio →</a>
+</div>
+
+    </article>
+  </main>
+  <footer>
+    <div>
+      <a href="./index.html">3D Studio</a> •
+      <a href="./guide.html">Guide &amp; FAQ</a> •
+      <a href="./about.html">About</a> •
+      <a href="./privacy.html">Privacy Policy</a> •
+      <a href="./terms.html">Terms of Service</a> •
+      <a href="./contact.html">Contact</a> •
+      <a href="https://empty-snowflake-9ade.alkhalidcybergroup.workers.dev" target="_blank" rel="noopener noreferrer">40 Free Tools ↗</a>
+    </div>
+    <p style="margin:8px 0 0">© 2026 MODESTUDIO. All rights reserved.</p>
+  </footer>
+</body>
+</html>
